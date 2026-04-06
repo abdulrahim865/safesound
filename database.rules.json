@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "monitoring": {
+      "$elderUid": {
+        ".read": "auth != null",
+        ".write": "auth != null && auth.uid === $elderUid"
+      }
+    }
+  }
+}
